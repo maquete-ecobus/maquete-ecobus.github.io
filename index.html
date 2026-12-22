@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#ede6da"><title>Maquete EcoBus: o caminho do resíduo</title>  <script type="module" crossorigin src="./assets/index-C0OMFib-.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C_OFPQ4M.css">
+</head>
+<body>
+<main id="palco" aria-label="Maquete em 3D"></main>
+<header id="topo">
+  <h1>O caminho do resíduo</h1>
+  <p id="resumo">Aperte um botão da maquete e siga a luz pelas ruas.</p>
+</header>
+<aside id="lado">
+  <div id="abas"><button data-aba="caminhos" aria-pressed="true">Resíduos</button><button data-aba="impressao" aria-pressed="false">Impressão</button></div>
+  <div id="caminhos">
+    <div id="residuos"></div>
+    <button id="parar" hidden>Apagar a luz</button>
+  </div>
+  <div id="impressao" hidden>
+    <h2>Ver a maquete em</h2>
+    <div id="filamentos"></div>
+    <div id="alvo"><button data-alvo="total">Maquete inteira</button><button data-alvo="piloto">Módulo piloto</button></div>
+    <div id="conta" aria-live="polite"></div>
+    <button id="comparar">Comparar filamentos</button>
+  </div>
+</aside>
+<section id="legenda" hidden aria-live="polite"><ol id="passos"></ol><h3 id="etapa"></h3><p id="frase"></p></section>
+<nav id="rodape" aria-label="Câmera e imagem">
+  <button data-cam="frente">Frente</button><button data-cam="cima">De cima</button><button data-cam="lateral">Lateral</button>
+  <button id="dentro" aria-pressed="false">Por dentro</button>
+  <button id="salvar"><span>Salvar</span> <span class="longo">imagem</span></button>
+</nav>
+<dialog id="tabela" aria-labelledby="titulo-tabela"><header><h2 id="titulo-tabela">Tempo e material</h2><button id="fechar">Fechar</button></header><div class="corpo"></div></dialog>
+</body></html>
